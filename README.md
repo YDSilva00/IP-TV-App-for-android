@@ -8,7 +8,7 @@
 [![Kotlin](https://img.shields.io/badge/Kotlin-2.0-7F52FF?logo=kotlin&logoColor=white)](https://kotlinlang.org)
 [![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Media3](https://img.shields.io/badge/Player-ExoPlayer%20%2F%20Media3-FF6F00)](https://developer.android.com/media/media3)
-[![Download APK](https://img.shields.io/badge/Download-APK-7C5CFF?logo=android&logoColor=white)](https://github.com/YDSilva00/pulse-tv/releases/latest/download/PulseTV.apk)
+[![Download APK](https://img.shields.io/badge/Download-APK-7C5CFF?logo=android&logoColor=white)](https://github.com/YDSilva00/IP-TV-App-for-android/releases/latest/download/PulseTV.apk)
 
 <img src="docs/screenshots/home.png" width="260" alt="Home screen"/>&nbsp;&nbsp;
 <img src="docs/screenshots/browse.png" width="260" alt="Browse categories"/>&nbsp;&nbsp;
@@ -40,7 +40,7 @@
 
 ## 📲 Install
 
-1. Download **[PulseTV.apk](https://github.com/YDSilva00/pulse-tv/releases/latest/download/PulseTV.apk)** on your Android phone (Android 8.0 or newer).
+1. Download **[PulseTV.apk](https://github.com/YDSilva00/IP-TV-App-for-android/releases/latest/download/PulseTV.apk)** on your Android phone (Android 8.0 or newer).
 2. Open the file. If Android asks, allow **"Install unknown apps"** for your browser or file manager.
 3. Tap **Install**, then open **Pulse TV**.
 
@@ -69,8 +69,8 @@
 Requirements: **Android Studio** (Koala or newer) or **JDK 17+** with the Android SDK.
 
 ```bash
-git clone https://github.com/YDSilva00/pulse-tv.git
-cd pulse-tv
+git clone https://github.com/YDSilva00/IP-TV-App-for-android.git
+cd IP-TV-App-for-android
 ./gradlew assembleRelease
 # APK → app/build/outputs/apk/release/app-release.apk
 ```
