@@ -1,0 +1,9 @@
+.gradle/
+.kotlin/
+build/
+local.properties
+.idea/
+*.iml
+.claude/
+# Original donation image (a cropped copy is in docs/ and the app resources)
+binance Id.png
